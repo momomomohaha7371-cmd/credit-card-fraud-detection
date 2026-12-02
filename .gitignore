@@ -1,0 +1,22 @@
+# Dataset
+creditcard.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Optuna database
+*.db
+
+# Generated models and artifacts
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+# Windows
+desktop.ini
